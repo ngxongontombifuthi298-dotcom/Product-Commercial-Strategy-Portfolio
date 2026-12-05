@@ -1,16 +1,16 @@
 **Project 2 — Fintech Business Models and Financial Analysis**
 
-Case study: Lesaka Technologies, Inc.
-Geographic focus: South Africa, with the company’s wider operating footprint acknowledged where relevant.
-Financial period: Years ended 30 June 2025 and 30 June 2026.
-Status: Completed desk-based public-company case study and Excel analysis.
+ Case study: Lesaka Technologies, Inc.
+ Geographic focus: South Africa, with the company’s wider operating footprint acknowledged where relevant.
+ Financial period: Years ended 30 June 2025 and 30 June 2026.
+ Status: Completed desk-based public-company case study and Excel analysis.
 
 *Project purpose*
-This project examines how a South African-focused fintech group creates and captures value across merchant, consumer and enterprise services. It combines a structured business-model analysis with a transparent review of publicly reported financial performance.
+ This project examines how a South African-focused fintech group creates and captures value across merchant, consumer and enterprise services. It combines a structured business-model analysis with a transparent review of publicly reported financial performance.
 The project uses Lesaka Technologies as a documented case study because the company publishes annual financial statements and segment information. It is an academic and skills-demonstration exercise. It is not commissioned by Lesaka, does not imply access to confidential company information, and is not an investment recommendation.
 
 *Business question*
-How does a diversified fintech group organise its products, customers and revenue streams, and what can publicly reported financial information tell us about its commercial performance?
+ How does a diversified fintech group organise its products, customers and revenue streams, and what can publicly reported financial information tell us about its commercial performance?
 
 *Deliverables*
 - Lesaka FY2025-FY2026 Business Model Financial Analysis.xlsx — source-data sheet, KPI calculations, business-model map, sensitivity analysis, definitions and dashboard.
@@ -55,7 +55,7 @@ These are descriptions of reported figures, not explanations of causation. See t
 - The project does not infer customer demand, market share, product superiority or future profitability from these financial figures.
 
 *Learning reflection*
-This case study helped me connect fintech products and customer segments to the commercial mechanics behind a payments business. It also reinforced that headline revenue alone is not enough: segment mix, net revenue, cost structure, profitability measures and the definitions used by management all matter. Most importantly, I learned to separate what a filing reports from what an analyst can reasonably infer.
+ This case study helped me connect fintech products and customer segments to the commercial mechanics behind a payments business. It also reinforced that headline revenue alone is not enough: segment mix, net revenue, cost structure, profitability measures and the definitions used by management all matter. Most importantly, I learned to separate what a filing reports from what an analyst can reasonably infer.
 
 *Sources*
-See Sources and Methodology.md for the source register and data treatment.
+ See Sources and Methodology.md for the source register and data treatment.
